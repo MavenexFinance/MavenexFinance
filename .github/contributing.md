@@ -32,7 +32,7 @@ This repository has reached an equilibrium state. We are past its accumulation p
 
 Your pull-request should pass the [official Awesome List's linter](https://github.com/sindresorhus/awesome-lint).
 
-It runs in the repository's [GitHub Actions workflows](https://github.com/kdeldycke/awesome-billing/tree/main/.github/workflows).
+It runs in the repository's [GitHub Actions workflows](https://github.com/thejabar/MavenexFinance/tree/main/.github/workflows).
 
 You can still anticipate issues by running the linter locally with:
 
@@ -154,7 +154,7 @@ Common edge cases (the yardstick: feature gating is what triggers 💸, not the 
 
 ## Editorial line
 
-The general editorial line for each list is [hinted in their introduction](https://github.com/kdeldycke/awesome-billing#readme).
+The general editorial line for each list is [hinted in their introduction](https://github.com/thejabar/MavenexFinance#readme).
 
 There's also some specific rules depending on the list:
 

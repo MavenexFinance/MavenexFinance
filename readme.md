@@ -1,20 +1,20 @@
 <!--lint disable awesome-heading-->
 
 <p align="center">
-  <a href="https://github.com/kdeldycke/awesome-billing/">
-    <img src="https://github.com/kdeldycke/awesome-billing/raw/main/assets/awesome-billing-header.jpg" alt="💰 Awesome Billing">
+  <a href="https://github.com/thejabar/MavenexFinance/">
+    <img src="https://github.com/thejabar/MavenexFinance/raw/main/assets/mavenex-finance-header.jpg" alt="💰 Mavenex Finance">
   </a>
 </p>
 
 <p align="center">
   <a href="https://go.nli.one/billing">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdeldycke/awesome-billing/main/assets/whop-logo-dark-background.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdeldycke/awesome-billing/main/assets/whop-logo-light-background.svg">
-      <img width="300" src="https://raw.githubusercontent.com/kdeldycke/awesome-billing/main/assets/whop-logo-light-background.svg" alt="Whop">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thejabar/MavenexFinance/main/assets/whop-logo-dark-background.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thejabar/MavenexFinance/main/assets/whop-logo-light-background.svg">
+      <img width="300" src="https://raw.githubusercontent.com/thejabar/MavenexFinance/main/assets/whop-logo-light-background.svg" alt="Whop">
     </picture>
     <br/>
-    <strong>Sponsored by Whop:</strong> if you use awesome-billing to design pricing, invoicing and subscription flows, Whop is a way to accept payments, manage subscriptions and sell your software, services or digital products worldwide, at competitive fees.
+    <strong>Sponsored by Whop:</strong> if you use Mavenex Finance to design pricing, invoicing and subscription flows, Whop is a way to accept payments, manage subscriptions and sell your software, services or digital products worldwide, at competitive fees.
   </a>
   <br/>
   <sup><i>(Partner link: your partner earns a commission from Whop, at no extra cost to you. As a bonus, you get their exclusive resources by private message after signing up, plus reduced fees within 24 to 48 hours.)</i></sup>
@@ -790,7 +790,7 @@ Your contributions are always welcome! Please take a look at the [contribution g
 
 ## Footnotes
 
-The [header image](https://github.com/kdeldycke/awesome-billing/blob/main/assets/awesome-billing-header.jpg) is based on a modified [photo](https://web.archive.org/web/20221210200108/https://unsplash.com/photos/u2zSzMTwIjQ) by [Denny Müller](https://web.archive.org/web/20221210200108/https://unsplash.com/@redaquamedia).
+The [header image](https://github.com/thejabar/MavenexFinance/blob/main/assets/mavenex-finance-header.jpg) is based on a modified [photo](https://web.archive.org/web/20221210200108/https://unsplash.com/photos/u2zSzMTwIjQ) by [Denny Müller](https://web.archive.org/web/20221210200108/https://unsplash.com/@redaquamedia).
 
 <!--lint disable no-undefined-references-->
 
