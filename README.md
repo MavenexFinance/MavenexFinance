@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <strong>A Financial Solution for your business</strong>
+</p>
+
+<p align="center">
   <a href="https://go.nli.one/billing">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thejabar/MavenexFinance/main/assets/whop-logo-dark-background.svg">

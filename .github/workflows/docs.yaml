@@ -12,10 +12,10 @@ name: 📚 Docs
       - changelog.md
       - citation.cff
       - "docs/**"
-      - license
+      - LICENSE
       - pyproject.toml
       - "readme.*.md"
-      - readme.md
+      - README.md
       - uv.lock
       - "**/*.py"
   schedule:

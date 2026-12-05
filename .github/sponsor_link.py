@@ -64,7 +64,7 @@ EXPECTED_LOCATION = (
     "&utm_medium=sponsor&utm_campaign=billing"
 )
 
-README_PATH = Path("readme.md")
+README_PATH = Path("README.md")
 
 LOG_BRANCH = "sponsor-link-log"
 
