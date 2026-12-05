@@ -301,7 +301,6 @@ Some reasons for rejection, which often overlaps, includes:
 - [too much URLs already pointing out to the same commercial domain name](https://github.com/kdeldycke/awesome-iam/pull/179#issuecomment-3023031941) (2 links are enough)
 - lack of feedback from the contributor on raised questions
 - deviance from these contribution guidelines
-- violation of the [code of conduct](code-of-conduct.md)
 
 ### How can I force a link into the list?
 

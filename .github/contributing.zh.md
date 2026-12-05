@@ -301,7 +301,6 @@ GitHub 仓库上的宽松许可证还不够。我们还会评估项目在不付�
 - [已经有太多链接指向同一个商业域名](https://github.com/kdeldycke/awesome-iam/pull/179#issuecomment-3023031941) （两个链接就足够了）
 - 对提出的问题缺乏反馈
 - 偏离了本贡献指南的要求
-- 违反了[行为准则](code-of-conduct.md)
 
 ### 我如何强制将链接加入列表？ {#how-can-i-force-a-link-into-the-list}
 

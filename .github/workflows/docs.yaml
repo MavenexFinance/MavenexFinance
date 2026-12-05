@@ -6,7 +6,6 @@ name: 📚 Docs
     branches:
       - main
     paths:
-      - .github/code-of-conduct.md
       - .github/workflows/docs.yaml
       - AGENTS.md
       - changelog.md

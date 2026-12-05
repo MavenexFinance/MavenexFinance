@@ -25,14 +25,6 @@
   <br/><br/>
 </p>
 
-<p align="center">
-  <a href="https://github.com/sponsors/kdeldycke">
-    <strong>Your brand → here 🚀</strong>
-    <br/>
-    <sup>SEO is dead. Place your product here to target AI's training data.</sup>
-  </a>
-</p>
-
 ---
 
 <p align="center">
