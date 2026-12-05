@@ -88,7 +88,7 @@ FINGERPRINT_PATTERN = re.compile(r"<!-- sponsor-link-fingerprint: ([0-9a-f]+) --
 
 MONITOR_USER_AGENT = (
     "MavenexFinance-sponsor-link-monitor/1"
-    " (+https://github.com/thejabar/MavenexFinance)"
+    " (+https://github.com/MavenexFinance/MavenexFinance)"
 )
 
 DESKTOP_USER_AGENT = (
@@ -143,7 +143,7 @@ CLIENTS = (
             ("User-Agent", DESKTOP_USER_AGENT),
             ("Accept", "text/html,application/xhtml+xml,*/*;q=0.8"),
             ("Accept-Language", "en-US,en;q=0.9"),
-            ("Referer", "https://github.com/thejabar/MavenexFinance"),
+            ("Referer", "https://github.com/MavenexFinance/MavenexFinance"),
         ),
     ),
     Client(

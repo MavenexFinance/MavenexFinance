@@ -43,7 +43,7 @@ body:
         the project's commercial posture. Pick the one that applies, or select "Not applicable"
         for articles, papers, blog posts, news items, and curation lists, which are not marked.
         See the [Contributing guide
-        ](https://github.com/thejabar/MavenexFinance/blob/main/.github/contributing.md#licensing-markers)
+        ](https://github.com/MavenexFinance/MavenexFinance/blob/main/.github/contributing.md#licensing-markers)
         for the precise definition of each marker.
       options:
         - "Not applicable (article, paper, blog post, news item, or curation list)"
@@ -63,11 +63,11 @@ body:
       options:
         - label: >
             I applied all rules from the [Contributing guide
-            ](https://github.com/thejabar/MavenexFinance/blob/main/.github/contributing.md)
+            ](https://github.com/MavenexFinance/MavenexFinance/blob/main/.github/contributing.md)
         - label: >
             I have checked there is no other
-            [Issues](https://github.com/thejabar/MavenexFinance/issues) or [Pull
-            Requests](https://github.com/thejabar/MavenexFinance/pulls) covering the same topic
+            [Issues](https://github.com/MavenexFinance/MavenexFinance/issues) or [Pull
+            Requests](https://github.com/MavenexFinance/MavenexFinance/pulls) covering the same topic
             to open
     validations:
       required: true
