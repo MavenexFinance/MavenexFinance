@@ -12,7 +12,8 @@ without following the redirect, and compares the answer with `EXPECTED_LOCATION`
 Each check writes one JSON record to the `LOG_BRANCH` branch. A record is written
 once and never changed, so the branch history keeps a dated trail of every answer,
 the days the link behaved included. When the link stops redirecting as agreed, the
-script opens an issue, then comments on it each time the answer changes.
+script opens an issue, then comments on it each time the answer changes. Once the
+link redirects as agreed again, the script closes that issue.
 
 Run it with `--dry-run` to probe the link and print the record without writing to
 GitHub.
@@ -572,6 +573,14 @@ class GitHub:
         found = FINGERPRINT_PATTERN.findall("\n".join(texts))
         return found[-1] if found else None
 
+    def close_issue(self, issue: dict[str, Any]) -> None:
+        """Resolve the open monitor issue once the link redirects as agreed again."""
+        self.call(
+            "PATCH",
+            f"/issues/{issue['number']}",
+            {"state": "closed", "state_reason": "completed"},
+        )
+
     def report(self, record: dict[str, Any], record_url: str | None) -> str | None:
         """Open or update the issue, and return its URL when this run wrote to it."""
         issue = self.find_open_issue()
@@ -595,6 +604,9 @@ class GitHub:
             created = self.call("POST", "/issues", {"title": ISSUE_TITLE, "body": body})
             return str(created["html_url"])
         if self.last_fingerprint(issue) == record["fingerprint"]:
+            if verdict == "ok":
+                self.close_issue(issue)
+                return str(issue["html_url"])
             return None
         intro = (
             "The link redirects to the agreed URL again."
@@ -606,6 +618,9 @@ class GitHub:
             f"/issues/{issue['number']}/comments",
             {"body": f"{intro}\n\n{report}\n{marker}\n"},
         )
+        if verdict == "ok":
+            self.close_issue(issue)
+            return str(issue["html_url"])
         return str(comment["html_url"])
 
 
@@ -639,16 +654,24 @@ def main() -> int:
 
     failures = []
     record_url = None
-    github = GitHub.from_environment()
-    try:
-        record_url = github.write_record(record)
-    except (OSError, KeyError, ValueError) as error:
-        failures.append(f"Writing the record to {LOG_BRANCH} failed: {error}")
     issue_url = None
     try:
-        issue_url = github.report(record, record_url)
-    except (OSError, KeyError, ValueError) as error:
-        failures.append(f"Updating the issue failed: {error}")
+        github = GitHub.from_environment()
+    except KeyError as error:
+        github = None
+        failures.append(
+            f"Missing {error} in the workflow environment."
+            " The sponsor link monitor needs GITHUB_TOKEN and GITHUB_REPOSITORY."
+        )
+    if github is not None:
+        try:
+            record_url = github.write_record(record)
+        except (OSError, KeyError, ValueError) as error:
+            failures.append(f"Writing the record to {LOG_BRANCH} failed: {error}")
+        try:
+            issue_url = github.report(record, record_url)
+        except (OSError, KeyError, ValueError) as error:
+            failures.append(f"Updating the issue failed: {error}")
 
     report = render_report(record, record_url)
     if issue_url:

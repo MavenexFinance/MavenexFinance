@@ -41,4 +41,4 @@ The 💸 and 🆓 markers are mutually exclusive. Articles, papers, and curation
 
 - [ ] I applied all rules from the [Contributing guide](https://github.com/MavenexFinance/MavenexFinance/blob/main/.github/contributing.md)
 - [ ] I checked there is no other [Issues](https://github.com/MavenexFinance/MavenexFinance/issues) or [Pull Requests](https://github.com/MavenexFinance/MavenexFinance/pulls) covering the same topic
-- [ ] I applied the changes to all translations in `readme.*.md` files
+- [ ] I applied the changes to all translated files (`.github/contributing.md` ↔ `.github/contributing.zh.md`; there is no translated README)

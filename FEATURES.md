@@ -16,9 +16,12 @@
 
 ## 1. Content — the knowledge base
 
-The core deliverable is `README.md`: **277 hand-curated entries** across **19 top-level sections**
-(52 headings including sub-sections), each entry reviewed against a published editorial policy and
-annotated with an editorial summary or an original quote.
+The core deliverable is `README.md`: **228 hand-curated link entries** (243 list items in total,
+of which 15 are unlinked editorial notes) across **19 top-level sections** (52 headings including
+sub-sections), each entry reviewed against a published editorial policy and annotated with an
+editorial summary or an original quote. The count is reproducible: 228 entry links outside the
+auto-generated table of contents, whose own 49 navigation links are excluded (the previously
+published figure of 277 was that TOC-inclusive count).
 
 ### 1.1 Section coverage
 
@@ -60,6 +63,9 @@ annotated with an editorial summary or an original quote.
   (`.github/contributing.md`, `.github/contributing.zh.md`).
 - **Sponsored slot** — a clearly disclosed, partner-linked sponsor block (Whop) with a
   marked commission disclosure, monitored for integrity by automation (§4.1).
+- **Sponsorship policy** — paid placement at the top of the list and of a section is available,
+  but it is always labelled as sponsored and never waives the 💸 commercial-vendor marker or the
+  inclusion criteria; editorial independence is preserved.
 
 ### 1.3 Media assets
 

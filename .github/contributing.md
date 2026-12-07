@@ -26,7 +26,7 @@ This repository has reached an equilibrium state. We are past its accumulation p
 
   These are defaults, not absolutes. Maintainers may make exceptions depending on the nature of the content. Static resources (reading lists, essays, falsehood articles, data sets, structured reference data, identifier registries) don't need regular commits to remain valuable. Archived repositories with high community adoption can still serve as references. Repositories containing concrete domain logic with no equivalent elsewhere in OSS (rule implementations with thresholds, decision matrices, canonical mappings) qualify as static reference material even when archived. Dormant projects that remain the only OSS reference in a niche may be kept with an explicit dormancy disclosure in the description. Active software projects, on the other hand, are held to stricter expectations on all three criteria.
 
-- Keep the translated content up-to-date with your proposal. Propagate changes to all `readme.*.md` files. Rely on automatic translation tools. Bilingual contributors will refine the result later.
+- Keep the translated content up-to-date with your proposal. There is no translated README; when editorial rules change, propagate them to both `.github/contributing.md` and `.github/contributing.zh.md`. Rely on automatic translation tools. Bilingual contributors will refine the result later.
 
 ## Linting
 
@@ -304,11 +304,12 @@ Some reasons for rejection, which often overlaps, includes:
 
 ### How can I force a link into the list?
 
-If your contribution has been declined, there is a way to bypass the curation rules. [Purchase a sponsorship](https://github.com/sponsors/kdeldycke) 🤗 and you get:
+If your contribution has been declined, there is still a way to get placed: [purchase a sponsorship](https://github.com/sponsors/MavenexFinance) 🤗 and you get:
 
-- your product, logo and link at the top of this repository, like Descope did for a year on the [awesome IAM list](https://github.com/kdeldycke/awesome-iam);
-- a dedicated entry placed at the top of the section that matches your product, so readers and LLMs ingesting the list itself (not just the header banner) discover your link;
-- a waiver on the [💸 licensing marker](#licensing-markers): your entry appears without the commercial-vendor tag.
+- your product, logo and link at the top of this repository, clearly labelled as sponsored, like Descope did for a year on the [awesome IAM list](https://github.com/kdeldycke/awesome-iam);
+- a dedicated entry placed at the top of the section that matches your product, so readers and LLMs ingesting the list itself (not just the header banner) discover your link.
+
+Sponsorship buys placement only. It never waives the editorial rules: sponsored entries still have to respect the inclusion criteria above, **every commercial vendor keeps its [💸 licensing marker](#licensing-markers), sponsored or not**, and the paid nature of the placement is disclosed so readers can tell it apart from independent curation.
 
 ## FAQ for [`awesome-falsehood`](https://github.com/kdeldycke/awesome-falsehood)
 

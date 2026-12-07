@@ -7,15 +7,9 @@ name: 📚 Docs
       - main
     paths:
       - .github/workflows/docs.yaml
-      - AGENTS.md
-      - changelog.md
-      - citation.cff
-      - "docs/**"
       - LICENSE
-      - pyproject.toml
-      - "readme.*.md"
       - README.md
-      - uv.lock
+      - pyproject.toml
       - "**/*.py"
   schedule:
     - cron: "43 6 15 * *"
