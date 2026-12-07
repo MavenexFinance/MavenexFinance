@@ -104,7 +104,7 @@ so every run is reproducible and dependency-fresh-typos years from now remain au
 |------|--------------------------|
 | **gitleaks** | Default secret-detection ruleset with a documented allowlist for known false positives (archived Twitter-status IDs) |
 | **lychee** | Link checker with ~25 surgical exclusions: bot-blocked domains (Medium, npmjs, Gusto, Towards Data Science…), rate-limited hosts, JS-only pages, archive/sci-hub mirrors, GitHub CDN release downloads, anchored `x.com` handling that avoids swallowing look-alike domains |
-| **typos** | Spell checking over tracked files including hidden ones; custom proper-noun dictionary (Github→GitHub, IOS→iOS, Javascript→JavaScript, MacOS→macOS, PATCHed, PNGs, PyPy→PyPI, Typescript→TypeScript) and project vocabulary (`astroid`, `certifi`, `sur`) |
+| **typos** | Spell checking over tracked files including hidden ones; custom proper-noun dictionary (GitHub, iOS, JavaScript, macOS, PyPI, TypeScript), acronym-with-suffix entries (PATCHed, PNGs) and project vocabulary (astroid, certifi, sur) |
 
 ---
 
